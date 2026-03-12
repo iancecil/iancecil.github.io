@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iancecil Waweru Njoroge | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Iancecil Waweru Njoroge - Full Stack Developer building and developing websites ready to be used by the WORLD.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>IanCecil<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">
+          <span class="name-line">Iancecil</span>
+          <span class="name-line accent">Waweru Njoroge</span>
+        </h1>
+        <p class="hero-title">Full Stack Developer</p>
+        <p class="hero-bio">Building and developing websites ready to be used by the <strong>WORLD</strong></p>
+        <div class="hero-badges">
+          <span class="badge"><span class="badge-dot"></span>Available for hire</span>
+          <span class="badge location-badge">Nairobi, Kenya</span>
+          <span class="badge company-badge">Little Genius Tech</span>
+        </div>
+        <div class="hero-actions">
+          <a href="https://github.com/iancecil" class="btn btn-primary" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            View GitHub
+          </a>
+          <a href="#projects" class="btn btn-outline">Explore Projects</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-container">
+          <img src="https://avatars.githubusercontent.com/u/60706462?v=4" alt="Iancecil Waweru Njoroge" class="avatar" loading="eager">
+          <div class="avatar-ring"></div>
+          <div class="avatar-glow"></div>
+        </div>
+        <div class="floating-cards">
+          <div class="float-card fc-1">
+            <span class="fc-icon">56</span>
+            <span class="fc-label">Repos</span>
+          </div>
+          <div class="float-card fc-2">
+            <span class="fc-icon">34</span>
+            <span class="fc-label">Followers</span>
+          </div>
+          <div class="float-card fc-3">
+            <span class="fc-icon">6+</span>
+            <span class="fc-label">Languages</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="section-container">
+      <h2 class="section-heading">
+        <span class="heading-number">01.</span> About Me
+      </h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>I am a creative <strong>Full Stack Developer</strong> passionate about creating great user experiences. I enjoy working collaboratively within a mission-driven team, have a strong sense of ownership and initiative, and am focused on achieving impactful business goals.</p>
+          <p>With hands-on experience in UI designing, developing, and implementing applications using a range of technologies and programming languages, I continuously seek to learn and develop new skills.</p>
+          <div class="tech-stack">
+            <h3>Tech Stack</h3>
+            <div class="tech-tags" id="techTags">
+              <!-- Populated dynamically from repos -->
+            </div>
+          </div>
+        </div>
+        <div class="about-timeline">
+          <h3>Journey</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-year">2020</span>
+              <p>Started GitHub journey, first steps into C++ and web development</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2021</span>
+              <p>Deep dive into JavaScript, PHP, React, and API development</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2022</span>
+              <p>Built portfolio, explored Kotlin, AWS hackathons, and AI projects</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2023</span>
+              <p>System design studies, Python projects, full-stack admin dashboards</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2025</span>
+              <p>Java OOP, Flutter mobile dev, LLM training, n8n automation</p>
+            </div>
+            <div class="timeline-item active">
+              <span class="timeline-year">2026</span>
+              <p>AI tools, web crawling, self-hosting, and expanding the frontier</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Stats Section -->
+  <section id="stats" class="stats">
+    <div class="section-container">
+      <h2 class="section-heading">
+        <span class="heading-number">02.</span> GitHub Stats
+      </h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" data-target="56">0</div>
+          <div class="stat-label">Public Repositories</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="34">0</div>
+          <div class="stat-label">Followers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="135">0</div>
+          <div class="stat-label">Following</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="6">0</div>
+          <div class="stat-label">Years on GitHub</div>
+        </div>
+      </div>
+      <div class="language-chart">
+        <h3>Languages Used</h3>
+        <div class="lang-bars" id="langBars">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="section-container">
+      <h2 class="section-heading">
+        <span class="heading-number">03.</span> All Projects
+      </h2>
+      <p class="section-subtitle">Every repository from my GitHub, fetched live.</p>
+
+      <!-- Filters -->
+      <div class="filter-bar">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="original">Original</button>
+          <button class="filter-tab" data-filter="forked">Forked</button>
+        </div>
+        <div class="filter-langs" id="filterLangs">
+          <!-- Populated dynamically -->
+        </div>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="text" id="searchInput" placeholder="Search projects...">
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projectsGrid">
+        <div class="loading-state">
+          <div class="loader"></div>
+          <p>Fetching repositories from GitHub...</p>
+        </div>
+      </div>
+
+      <div class="projects-count" id="projectsCount"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="section-container">
+      <h2 class="section-heading">
+        <span class="heading-number">04.</span> Get In Touch
+      </h2>
+      <p class="contact-text">I'm always open to new opportunities, collaborations, or just a friendly chat about tech.</p>
+      <div class="contact-links">
+        <a href="https://github.com/iancecil" class="contact-card" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="mailto:wiancecil64@gmail.com" class="contact-card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Email</span>
+        </a>
+        <a href="https://deploywith.me" class="contact-card" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>Website</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-brand">
+        <span class="logo-bracket">&lt;</span>IanCecil<span class="logo-bracket"> /&gt;</span>
+      </p>
+      <p class="footer-copy">&copy; 2026 Iancecil Waweru Njoroge. Built with passion.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
